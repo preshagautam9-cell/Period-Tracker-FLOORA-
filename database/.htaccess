@@ -1,0 +1,2 @@
+# Keep the SQL seed out of the browser.
+Require all denied
